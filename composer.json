@@ -15,7 +15,7 @@
     },
     "require": {
         "php": "^7.2.5 || ^8.0",
-        "guzzlehttp/guzzle": "^7.15.2",
+        "guzzlehttp/guzzle": "^7.19.1",
         "overtrue/http": "^1.2.3"
     },
     "scripts": {

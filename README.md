@@ -44,7 +44,7 @@ var_dump($result);
 
 ## Requirements and compatibility
 
-Version 2 requires PHP 7.2.5+ (PHP 7 or 8), Guzzle 7.15.2+, and
+Version 2 requires PHP 7.2.5+ (PHP 7 or 8), Guzzle 7.19.1+, and
 `overtrue/http` 1.2.3+. Use a currently supported PHP release for production.
 The PHP minimum and Guzzle 7 requirement are breaking changes from version 1.
 
